@@ -1,4 +1,4 @@
-# Mandapaka Chinni Durga Vara Prasad — Elite Portfolio
+# Mandapaka Chinni Durga Vara Prasad — Portfolio
 
 A single-page, production-ready portfolio built with **Flask + HTML/CSS/JavaScript + Three.js**.
 Premium dark/white design, cinematic scroll reveals, and an interactive 3D desk
